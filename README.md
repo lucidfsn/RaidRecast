@@ -8,7 +8,7 @@
 | --- | --- |
 | Offensive Raid Buffs | Burst windows from Battle Litany, Chain Stratagem, Divination and other damage boosts |
 | Party Mitigation | Damage reduction, tank utility and shields including Reprisal, Feint, Divine Veil and Shake It Off |
-| Healing & Shields | Recovery and healer defensive cooldowns including Kerachole, Sacred Soil and Temperance |
+| Healing & Shields | Recovery and healer defensive cooldowns including Kerachole, Sacred Soil, Temperance and Improvisation |
 
 RaidRecast automatically follows your job when you’re alone and adapts to your party when you group up. Two Dragoons using Battle Litany get separate timers marked **DRG 5** and **DRG 6** if they occupy those slots. Shared role actions work the same way. Hover over an icon for the player’s name and remaining time.
 
@@ -40,8 +40,8 @@ Timers estimate recast from observed PvE actions. A blank icon can mean the time
 
 RaidRecast runs through Dalamud without ACT. Square Enix prohibits third-party tools. If you encounter a problem, disable the plugin in `/xlplugins` and check `/xllog`. Remove player names and other personal details before sharing logs.
 
-## Version 0.1.6.0
+## Version 0.1.6.1
 
-[Download the plugin ZIP](dist/RaidRecast-0.1.6.0.zip) · Dalamud API 15
+[Download the plugin ZIP](dist/RaidRecast-0.1.6.1.zip) · Dalamud API 15
 
-SHA-256 `08c90a9414886ada198655face14be6ef9ac7ae924132e0f609e014ef9d3c192`
+SHA-256 `23853479f24e0ecac2af8c20d381a62ca0c22d990a01762cd350dc859917cf5f`
