@@ -1,6 +1,6 @@
 # RaidRecast
 
-Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.0.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
+Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.1.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
 
 ## Install through Dalamud
 
@@ -14,6 +14,12 @@ https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/repo.json
 3. Open `/xlplugins`, search for **RaidRecast** and install. Leave API compatibility checks enabled.
 4. Run `/raidrecast`. Join a party of two or more outside PvP. Drag unlocked icons to position the grids, then lock them.
 
+## Solo testing and layout
+
+- `/raidrecast preview` displays eight example players using your grid settings. Drag an icon to reposition its entire grid even if locked. Right-click an icon to start its sample recast. **Simulate cooldowns** shows staggered timers with 1–30 seconds remaining. **Reset examples** clears only sample timers. **Done** or closing settings restores normal display. Enable **Show** on any hidden grids.
+- `/raidrecast solo` shows your own tracked actions while alone. Real casts drive these timers. Hide self is temporarily ignored. Joining a party ends solo debug.
+- `/raidrecast off` exits testing and closes settings. Both modes end on zone change. Grid changes persist, testing modes do not.
+
 ## First checks
 
 - A question mark means the tracker has no observation yet. Use a tracked action and compare the clockwise reveal and seconds against your hotbar. Disable **Hide self** under Party Mitigation to see your own mitigation.
@@ -25,8 +31,8 @@ If capture fails or the client becomes unstable, disable RaidRecast in `/xlplugi
 
 ## Build integrity
 
-SHA-256 for `dist/RaidRecast-0.1.0.0.zip`
+SHA-256 for `dist/RaidRecast-0.1.1.0.zip`
 
 ```
-63a609a602d17b7f14f485d6a16729da3c04695fd05d281fd2eb854eec5315d6
+20044d8e0f64de6f3af1e6c0c1efb3f712c68a6b1a162d93fa154d26966efeb8
 ```
