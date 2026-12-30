@@ -1,6 +1,8 @@
 # RaidRecast
 
-Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.2.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
+Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.3.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
+
+Arcane Crest now appears under Party Mitigation for each eligible Reaper.
 
 ## Install through Dalamud
 
@@ -35,8 +37,8 @@ If capture fails or the client becomes unstable, disable RaidRecast in `/xlplugi
 
 ## Build integrity
 
-SHA-256 for `dist/RaidRecast-0.1.2.0.zip`
+SHA-256 for `dist/RaidRecast-0.1.3.0.zip`
 
 ```
-02cc47f2e2738d3a16a8732897400330a685b864124f409c3429df306d0387f2
+9303ec472ada33b5c52187cf0d9d697d244d7bfe62fc26593b619c48bd82a259
 ```
