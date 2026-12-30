@@ -1,49 +1,47 @@
+<p align="center"><img src="assets/raidrecast.png" width="104" height="104" alt="RaidRecast crystal and gold cooldown arrow"></p>
+
 # RaidRecast
 
-Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.5.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
+**See when your party’s next raid buff, mitigation or heal comes off cooldown.** RaidRecast brings the actions you care about into three movable groups of FFXIV icons. Place them around your hotbars and follow the countdowns without switching targets.
 
-Arcane Crest now appears under Party Mitigation for each eligible Reaper.
+| Group | What you can track |
+| --- | --- |
+| Offensive Raid Buffs | Burst windows from Battle Litany, Chain Stratagem, Divination and other damage boosts |
+| Party Mitigation | Damage reduction, tank utility and shields including Reprisal, Feint, Divine Veil and Arcane Crest |
+| Healing & Shields | Recovery and healer defensive cooldowns including Kerachole, Sacred Soil and Temperance |
 
-## Install through Dalamud
+RaidRecast automatically follows your job when you’re alone and adapts to your party when you group up. Two Dragoons using Battle Litany get separate timers marked **DRG 5** and **DRG 6** if they occupy those slots. Shared role actions work the same way. Hover over an icon for the player’s name and remaining time.
 
-1. Open `/xlsettings` and select **Experimental**.
-2. Under **Custom Plugin Repositories**, paste the following URL, press **+**, enable the entry and save.
+## Install or update
+
+1. Open `/xlsettings` and find **Custom Plugin Repositories**.
+2. Add this URL with **+**, enable the entry and save.
 
 ```text
 https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/repo.json
 ```
 
-3. Open `/xlplugins`, search for **RaidRecast** and install. Leave API compatibility checks enabled.
-4. Run `/raidrecast`. Tracking starts automatically when solo or in a party outside PvP. Drag unlocked icons to position the grids, then lock them.
+3. Open `/xlplugins`, search for **RaidRecast**, and choose **Install** or **Update**.
+4. Open `/rr` or `/raidrecast`. Select **Layout preview** for a sample party, then **Simulate cooldowns** to see the timers in motion.
 
-## Cooldown appearance
+## Make the timers easy to read
 
-Open `/rr` and expand **Cooldown appearance**. Choose **Large centered** or **Small bottom left**. Adjust timer and duplicate label size and backgrounds separately. The text remains bright when you reduce icon opacity. A thin outline and gold last five seconds are enabled by default. You can adjust the highlight threshold, show tenths under ten seconds, change the sweep darkness or disable the numbers or sweep. **Reset appearance** preserves your layout.
+In **Cooldown appearance**, choose large centered numbers or small numbers in the bottom-left corner. Adjust timer size, outline and background, then tune the job and slot labels separately. Icon opacity leaves text brightness unchanged. Highlight the last few seconds in gold, show tenths below ten seconds, or use the clockwise sweep on its own.
 
-## Layout and testing
+## Fit the layout around your hotbars
 
-Open the menu with `/rr` or `/raidrecast`. If another plugin has claimed the short command, use the long one. All controls are in the menu.
+- **Fill first** sets whether rows or columns fill first. Set horizontal and vertical directions independently. To grow upward from the bottom of your screen, select **Rows**, **Bottom to top**, and **Wrap into rows**.
+- Drag an unlocked icon to move its whole group. **Lock** prevents dragging even in preview. **Click through all icons** also turns off tooltips and mouse input.
+- **Hide self in party** filters your own icons while grouped. Choose individual abilities under **Actions**. Closing preview keeps your layout and returns to live tracking.
 
-- Choose **Fill first** (Rows or Columns), **Horizontal**, and **Vertical** for each segment. Enable wrapping and set the number per row or column. With Rows and Bottom to top the next row appears above. With Columns and Right to left the next column appears to the left. Without wrapping the segment stays on one line.
-- **Lock** blocks dragging in every mode. Tooltips and preview right-click simulation remain available unless click-through is on.
-- **Layout preview** shows a sample party. Drag an unlocked icon to position its segment. Right-click an icon to simulate one cast, or use **Simulate cooldowns**. Close settings or select **Done** to exit preview.
-- **Click through all icons** disables tooltips, dragging and icon clicks, including in preview. Turn it off temporarily to move a segment.
-- **Hide self in party** applies only when grouped. Solo tracking automatically shows your eligible enabled actions.
-- An icon without a number can mean no cast has been observed or the timer has ended. Hover with tooltips enabled and click-through off to distinguish them.
+## Reading the display
 
-## First checks
+Timers estimate recast from observed PvE actions. A blank icon can mean the timer elapsed or no cast was observed. A tilde marks an estimate for Tempera Coat because shield absorption can shorten the recast. Resources, prerequisites and missed actions can affect actual availability.
 
-- Use a tracked action and compare the clockwise reveal and seconds against your hotbar. Disable **Hide self** under Party Mitigation to see your own mitigation.
-- Test two players using the same action. Check job and party slot labels, independent timers and hover tooltips.
-- Confirm settings persist across a reload. Check that cancelling a pull countdown leaves action timers intact.
-- Cooldowns are estimates. Missed events, conditional reductions, transformed actions and resource requirements can affect readiness.
+RaidRecast runs through Dalamud without ACT. Square Enix prohibits third-party tools. If you encounter a problem, disable the plugin in `/xlplugins` and check `/xllog`. Remove player names and other personal details before sharing logs.
 
-If capture fails or the client becomes unstable, disable RaidRecast in `/xlplugins`. Check `/xllog` and redact identifying details before sharing errors.
+## Version 0.1.5.1
 
-## Build integrity
+[Download the plugin ZIP](dist/RaidRecast-0.1.5.1.zip) · Dalamud API 15
 
-SHA-256 for `dist/RaidRecast-0.1.5.0.zip`
-
-```
-1fb0eefc85cd5dfcfb580788eed3c26fd2c3ce0ca92fa4048104770c0fbfadea
-```
+SHA-256 `54d251f0bc10563e0afc00db38e59aa3686bac54e34bbb4326e1a0ae4ca3dd1a`

@@ -2,21 +2,26 @@
   {
     "Name": "RaidRecast",
     "InternalName": "RaidRecast",
-    "Author": "RaidRecast",
-    "AssemblyVersion": "0.1.5.0",
+    "Author": "lucidfsn",
+    "AssemblyVersion": "0.1.5.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "Track party cooldowns in three grids.",
-    "Description": "Experimental PvE tracker. Use /raidrecast to configure. Timers estimate recast from observed actions.",
+    "Punchline": "Track raid buffs, mitigation and healing cooldowns at a glance.",
+    "Description": "Plan your next burst or raidwide with three movable groups of action icons. RaidRecast follows your current job when solo and adjusts to your party as players join or leave. When two players share an ability, each gets a separate timer labeled by job and party slot.\n\nChoose large centered or small bottom-left countdowns, highlight the final seconds, and set how each group fills and wraps. Open /rr or /raidrecast to preview the layout with a sample party.\n\nTimers estimate remaining recast from observed actions. A blank icon can also mean no cast has been observed yet.",
     "RepoUrl": "https://github.com/lucidfsn/RaidRecast",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.5.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.5.0.zip",
-    "DownloadCount": 0,
-    "LastUpdate": 1798664816,
+    "IconUrl": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/assets/raidrecast.png",
     "Tags": [
       "raid",
-      "cooldown"
+      "cooldowns",
+      "party",
+      "mitigation",
+      "healing",
+      "hotbar"
     ],
-    "Changelog": "Automatic solo and party tracking. Open /rr > Cooldown appearance for centered or bottom-left timers, improved duplicate labels, outlines, final seconds and sweep settings."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.5.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.5.1.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798665241,
+    "Changelog": "New plugin icon and description, automatic solo tracking, improved owner labels, and customizable small or large countdowns under /rr > Cooldown appearance."
   }
 ]
