@@ -3,20 +3,20 @@
     "Name": "RaidRecast",
     "InternalName": "RaidRecast",
     "Author": "RaidRecast",
-    "AssemblyVersion": "0.1.4.0",
+    "AssemblyVersion": "0.1.5.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Track party cooldowns in three grids.",
     "Description": "Experimental PvE tracker. Use /raidrecast to configure. Timers estimate recast from observed actions.",
     "RepoUrl": "https://github.com/lucidfsn/RaidRecast",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.4.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.4.0.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.5.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.5.0.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798663832,
+    "LastUpdate": 1798664816,
     "Tags": [
       "raid",
       "cooldown"
     ],
-    "Changelog": "Select rows or columns first and set horizontal and vertical directions independently. Lock now prevents dragging in layout preview."
+    "Changelog": "Automatic solo and party tracking. Open /rr > Cooldown appearance for centered or bottom-left timers, improved duplicate labels, outlines, final seconds and sweep settings."
   }
 ]
