@@ -39,9 +39,3 @@ In **Cooldown appearance**, choose large centered numbers or small numbers in th
 Timers estimate recast from observed PvE actions. A blank icon can mean the timer elapsed or no cast was observed. A tilde marks an estimate for Tempera Coat because shield absorption can shorten the recast. Resources, prerequisites and missed actions can affect actual availability.
 
 RaidRecast runs through Dalamud without ACT. Square Enix prohibits third-party tools. If you encounter a problem, disable the plugin in `/xlplugins` and check `/xllog`. Remove player names and other personal details before sharing logs.
-
-## Version 0.1.6.2
-
-[Download the plugin ZIP](dist/RaidRecast-0.1.6.2.zip) · Dalamud API 15
-
-SHA-256 `fad0c05a2f23937f1ee1223ea214c1fa2791450d1276a30d34a6eb722355dddb`
