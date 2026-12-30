@@ -1,0 +1,21 @@
+[
+  {
+    "Name": "RaidRecast",
+    "InternalName": "RaidRecast",
+    "Author": "RaidRecast",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "Track party cooldowns in three grids.",
+    "Description": "Experimental PvE tracker. Use /raidrecast to configure. Timers estimate recast from observed actions.",
+    "RepoUrl": "https://github.com/lucidfsn/RaidRecast",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/dist/RaidRecast-0.1.0.0.zip",
+    "DownloadCount": 0,
+    "LastUpdate": 1798658366,
+    "Tags": [
+      "raid",
+      "cooldown"
+    ]
+  }
+]
