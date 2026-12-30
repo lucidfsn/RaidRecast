@@ -1,6 +1,6 @@
 # RaidRecast
 
-Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.3.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
+Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.4.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
 
 Arcane Crest now appears under Party Mitigation for each eligible Reaper.
 
@@ -20,8 +20,9 @@ https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/repo.json
 
 Open the menu with `/rr` or `/raidrecast`. If another plugin has claimed the short command, use the long one. All controls are in the menu.
 
-- Each segment has its own **Direction**. Left to right and right to left use one row. Top to bottom and bottom to top use one column. Turn on wrapping to restore a multi-line grid or fit a long list on a smaller screen.
-- **Layout preview** shows a sample party. Drag an icon to position its segment, even when locked. Right-click an icon to simulate one cast, or use **Simulate cooldowns**. Close settings or select **Done** to exit preview.
+- Choose **Fill first** (Rows or Columns), **Horizontal**, and **Vertical** for each segment. Enable wrapping and set the number per row or column. With Rows and Bottom to top the next row appears above. With Columns and Right to left the next column appears to the left. Without wrapping the segment stays on one line.
+- **Lock** blocks dragging in every mode. Tooltips and preview right-click simulation remain available unless click-through is on.
+- **Layout preview** shows a sample party. Drag an unlocked icon to position its segment. Right-click an icon to simulate one cast, or use **Simulate cooldowns**. Close settings or select **Done** to exit preview.
 - **Click through all icons** disables tooltips, dragging and icon clicks, including in preview. Turn it off temporarily to move a segment.
 - **Solo debug** tracks your own real actions until disabled, zoning or joining a party. Hide self is temporarily ignored.
 - An icon without a number can mean no cast has been observed or the timer has ended. Hover with tooltips enabled and click-through off to distinguish them.
@@ -37,8 +38,8 @@ If capture fails or the client becomes unstable, disable RaidRecast in `/xlplugi
 
 ## Build integrity
 
-SHA-256 for `dist/RaidRecast-0.1.3.0.zip`
+SHA-256 for `dist/RaidRecast-0.1.4.0.zip`
 
 ```
-9303ec472ada33b5c52187cf0d9d697d244d7bfe62fc26593b619c48bd82a259
+c04cbff46a668c68ba95f7c2d7c9f164cbd2ee94d12300a87a797e48fc94d0e5
 ```
