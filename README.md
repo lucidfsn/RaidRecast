@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/raidrecast.png" width="104" height="104" alt="RaidRecast crystal and gold cooldown arrow"></p>
+<p align="center"><img src="assets/raidrecast.png" width="104" height="104" alt="RaidRecast party roles: blue shield, green cross and red sword"></p>
 
 # RaidRecast
 
