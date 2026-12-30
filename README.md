@@ -6,7 +6,7 @@
 
 | Group | What you can track |
 | --- | --- |
-| Offensive Raid Buffs | Burst windows from Battle Litany, Chain Stratagem, Divination and other damage boosts |
+| Raid Buff | Burst windows from Battle Litany, Chain Stratagem, Divination and other raid buffs |
 | Party Mitigation | Damage reduction, tank utility and shields including Reprisal, Feint, Divine Veil and Shake It Off |
 | Healing & Shields | Recovery and healer defensive cooldowns including Kerachole, Sacred Soil, Temperance and Improvisation |
 
@@ -40,8 +40,8 @@ Timers estimate recast from observed PvE actions. A blank icon can mean the time
 
 RaidRecast runs through Dalamud without ACT. Square Enix prohibits third-party tools. If you encounter a problem, disable the plugin in `/xlplugins` and check `/xllog`. Remove player names and other personal details before sharing logs.
 
-## Version 0.1.6.1
+## Version 0.1.6.2
 
-[Download the plugin ZIP](dist/RaidRecast-0.1.6.1.zip) · Dalamud API 15
+[Download the plugin ZIP](dist/RaidRecast-0.1.6.2.zip) · Dalamud API 15
 
-SHA-256 `23853479f24e0ecac2af8c20d381a62ca0c22d990a01762cd350dc859917cf5f`
+SHA-256 `fad0c05a2f23937f1ee1223ea214c1fa2791450d1276a30d34a6eb722355dddb`
