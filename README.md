@@ -1,6 +1,6 @@
 # RaidRecast
 
-Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.1.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
+Experimental FFXIV PvE party cooldown tracker for Dalamud API 15. This testing feed distributes version 0.1.2.0. The build passed offline checks. In-game operation and stability are unverified. Third-party tools are prohibited by Square Enix.
 
 ## Install through Dalamud
 
@@ -14,15 +14,19 @@ https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/repo.json
 3. Open `/xlplugins`, search for **RaidRecast** and install. Leave API compatibility checks enabled.
 4. Run `/raidrecast`. Join a party of two or more outside PvP. Drag unlocked icons to position the grids, then lock them.
 
-## Solo testing and layout
+## Layout and testing
 
-- `/raidrecast preview` displays eight example players using your grid settings. Drag an icon to reposition its entire grid even if locked. Right-click an icon to start its sample recast. **Simulate cooldowns** shows staggered timers with 1–30 seconds remaining. **Reset examples** clears only sample timers. **Done** or closing settings restores normal display. Enable **Show** on any hidden grids.
-- `/raidrecast solo` shows your own tracked actions while alone. Real casts drive these timers. Hide self is temporarily ignored. Joining a party ends solo debug.
-- `/raidrecast off` exits testing and closes settings. Both modes end on zone change. Grid changes persist, testing modes do not.
+Open the menu with `/rr` or `/raidrecast`. If another plugin has claimed the short command, use the long one. All controls are in the menu.
+
+- Each segment has its own **Direction**. Left to right and right to left use one row. Top to bottom and bottom to top use one column. Turn on wrapping to restore a multi-line grid or fit a long list on a smaller screen.
+- **Layout preview** shows a sample party. Drag an icon to position its segment, even when locked. Right-click an icon to simulate one cast, or use **Simulate cooldowns**. Close settings or select **Done** to exit preview.
+- **Click through all icons** disables tooltips, dragging and icon clicks, including in preview. Turn it off temporarily to move a segment.
+- **Solo debug** tracks your own real actions until disabled, zoning or joining a party. Hide self is temporarily ignored.
+- An icon without a number can mean no cast has been observed or the timer has ended. Hover with tooltips enabled and click-through off to distinguish them.
 
 ## First checks
 
-- A question mark means the tracker has no observation yet. Use a tracked action and compare the clockwise reveal and seconds against your hotbar. Disable **Hide self** under Party Mitigation to see your own mitigation.
+- Use a tracked action and compare the clockwise reveal and seconds against your hotbar. Disable **Hide self** under Party Mitigation to see your own mitigation.
 - Test two players using the same action. Check job and party slot labels, independent timers and hover tooltips.
 - Confirm settings persist across a reload. Check that cancelling a pull countdown leaves action timers intact.
 - Cooldowns are estimates. Missed events, conditional reductions, transformed actions and resource requirements can affect readiness.
@@ -31,8 +35,8 @@ If capture fails or the client becomes unstable, disable RaidRecast in `/xlplugi
 
 ## Build integrity
 
-SHA-256 for `dist/RaidRecast-0.1.1.0.zip`
+SHA-256 for `dist/RaidRecast-0.1.2.0.zip`
 
 ```
-20044d8e0f64de6f3af1e6c0c1efb3f712c68a6b1a162d93fa154d26966efeb8
+02cc47f2e2738d3a16a8732897400330a685b864124f409c3429df306d0387f2
 ```
