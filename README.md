@@ -4,7 +4,7 @@
 
 **RaidRecast is a Dalamud plugin for Final Fantasy XIV that tracks cooldowns solo and in a party.** Arrange three independent groups of action icons around your hotbars to see when your next burst window starts, who has mitigation available, and which healing cooldowns are coming back.
 
-[Install or update](#install-or-update) · [Release notes](https://github.com/lucidfsn/RaidRecast/releases) · [Report an issue](https://github.com/lucidfsn/RaidRecast/issues/new/choose) · [Developer guide](CONTRIBUTING.md)
+[Install or update](#install-or-update) · [Release notes](https://github.com/lucidfsn/RaidRecast/releases)
 
 | Group | What you can track |
 | --- | --- |
@@ -40,4 +40,4 @@ In **Cooldown appearance**, choose large centered numbers or small numbers in th
 
 Timers estimate recast from observed PvE actions. A blank icon can mean the timer elapsed or no cast was observed. A tilde marks an estimate for Tempera Coat because shield absorption can shorten the recast. Resources, prerequisites and missed actions can affect actual availability.
 
-RaidRecast runs through Dalamud without ACT. Square Enix prohibits third-party tools. If you encounter a problem, disable the plugin in `/xlplugins` and check `/xllog`. Remove player names and other personal details before sharing logs.
+RaidRecast runs through Dalamud without ACT. Square Enix prohibits third-party tools.

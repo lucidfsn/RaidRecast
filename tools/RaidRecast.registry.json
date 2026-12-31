@@ -1,6 +1,4 @@
 {
-  "scope": "27 Triggernometry visual cooldowns only",
-  "reference": "PvE job guides referencing patch 7.5, levels 1-100. Static review only. Check actual unlocks separately.",
   "key": [
     "memberId",
     "canonicalId"
