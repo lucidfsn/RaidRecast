@@ -2,7 +2,9 @@
 
 # RaidRecast
 
-**See when your party’s next raid buff, mitigation or heal comes off cooldown.** RaidRecast brings the actions you care about into three movable groups of FFXIV icons. Place them around your hotbars and follow the countdowns without switching targets.
+**RaidRecast is a Dalamud plugin for Final Fantasy XIV that tracks cooldowns solo and in a party.** Arrange three independent groups of action icons around your hotbars to see when your next burst window starts, who has mitigation available, and which healing cooldowns are coming back.
+
+[Install or update](#install-or-update) · [Release notes](https://github.com/lucidfsn/RaidRecast/releases) · [Report an issue](https://github.com/lucidfsn/RaidRecast/issues/new/choose) · [Developer guide](CONTRIBUTING.md)
 
 | Group | What you can track |
 | --- | --- |
@@ -10,7 +12,7 @@
 | Party Mitigation | Damage reduction, tank utility and shields including Reprisal, Feint, Divine Veil and Shake It Off |
 | Healing & Shields | Recovery and healer defensive cooldowns including Kerachole, Sacred Soil, Temperance and Improvisation |
 
-RaidRecast automatically follows your job when you’re alone and adapts to your party when you group up. Two Dragoons using Battle Litany get separate timers marked **DRG 5** and **DRG 6** if they occupy those slots. Shared role actions work the same way. Hover over an icon for the player’s name and remaining time.
+RaidRecast automatically follows your job when you’re alone and adapts to your party when you group up. Two Dragoons using Battle Litany get separate timers marked **DRG 5** and **DRG 6** if they occupy those slots. Shared role actions work the same way. With tooltips enabled, hover over an icon for the player’s name and remaining time.
 
 ## Install or update
 
