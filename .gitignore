@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.zip
+/dist/
+/Action.csv
+__pycache__/

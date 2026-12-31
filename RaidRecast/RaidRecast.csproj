@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<TargetFramework>net10.0</TargetFramework><Version>0.1.6.2</Version>
+<ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+<PlatformTarget>x64</PlatformTarget>
+<DALAMUD_HOME Condition="'$(DALAMUD_HOME)'==''">$(APPDATA)/XIVLauncher/addon/Hooks/dev</DALAMUD_HOME>
+</PropertyGroup>
+<ItemGroup>
+<Reference Include="$(DALAMUD_HOME)/Dalamud.dll;$(DALAMUD_HOME)/Dalamud.Bindings.ImGui.dll;$(DALAMUD_HOME)/FFXIVClientStructs.dll;$(DALAMUD_HOME)/Lumina.dll;$(DALAMUD_HOME)/Lumina.Excel.dll;$(DALAMUD_HOME)/InteropGenerator.Runtime.dll"><Private>false</Private></Reference>
+<None Update="Actions.json;ActionOverlay.png;RaidRecast.json" CopyToOutputDirectory="PreserveNewest"/>
+</ItemGroup>
+</Project>

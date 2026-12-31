@@ -1,0 +1,622 @@
+{
+  "scope": "27 Triggernometry visual cooldowns only",
+  "reference": "PvE job guides referencing patch 7.5, levels 1-100. Static review only. Check actual unlocks separately.",
+  "key": [
+    "memberId",
+    "canonicalId"
+  ],
+  "sort": [
+    "priority",
+    "order",
+    "partySlot"
+  ],
+  "actions": [
+    {
+      "display": "Dokumori",
+      "segment": "offense",
+      "owner": "ninja",
+      "priority": 0,
+      "order": 0,
+      "canonicalId": 36957,
+      "exportHex": "905D",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/ninja/",
+      "rules": [
+        {
+          "minLevel": 15,
+          "maxLevel": 65,
+          "startId": 2248,
+          "startAction": "Mug",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A2248"
+        },
+        {
+          "minLevel": 66,
+          "maxLevel": 100,
+          "startId": 36957,
+          "startAction": "Dokumori",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A36957"
+        }
+      ]
+    },
+    {
+      "display": "Chain Stratagem",
+      "segment": "offense",
+      "owner": "scholar",
+      "priority": 1,
+      "order": 1,
+      "canonicalId": 7436,
+      "exportHex": "1D0C",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/scholar/",
+      "rules": [
+        {
+          "minLevel": 66,
+          "maxLevel": 100,
+          "startId": 7436,
+          "startAction": "Chain Stratagem",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7436"
+        }
+      ]
+    },
+    {
+      "display": "Battle Litany",
+      "segment": "offense",
+      "owner": "dragoon",
+      "priority": 2,
+      "order": 2,
+      "canonicalId": 3557,
+      "exportHex": "DE5",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/dragoon/",
+      "rules": [
+        {
+          "minLevel": 52,
+          "maxLevel": 100,
+          "startId": 3557,
+          "startAction": "Battle Litany",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A3557"
+        }
+      ]
+    },
+    {
+      "display": "Battle Voice",
+      "segment": "offense",
+      "owner": "bard",
+      "priority": 3,
+      "order": 3,
+      "canonicalId": 118,
+      "exportHex": "76",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/bard/",
+      "rules": [
+        {
+          "minLevel": 50,
+          "maxLevel": 100,
+          "startId": 118,
+          "startAction": "Battle Voice",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A118"
+        }
+      ]
+    },
+    {
+      "display": "Radiant Finale",
+      "segment": "offense",
+      "owner": "bard",
+      "priority": 4,
+      "order": 4,
+      "canonicalId": 25785,
+      "exportHex": "64B9",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/bard/",
+      "rules": [
+        {
+          "minLevel": 90,
+          "maxLevel": 100,
+          "startId": 25785,
+          "startAction": "Radiant Finale",
+          "seconds": 110,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A25785"
+        }
+      ]
+    },
+    {
+      "display": "Divination",
+      "segment": "offense",
+      "owner": "astrologian",
+      "priority": 5,
+      "order": 5,
+      "canonicalId": 16552,
+      "exportHex": "40A8",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/astrologian/",
+      "rules": [
+        {
+          "minLevel": 50,
+          "maxLevel": 100,
+          "startId": 16552,
+          "startAction": "Divination",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16552"
+        }
+      ]
+    },
+    {
+      "display": "Brotherhood",
+      "segment": "offense",
+      "owner": "monk",
+      "priority": 6,
+      "order": 6,
+      "canonicalId": 7396,
+      "exportHex": "1CE4",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/monk/",
+      "rules": [
+        {
+          "minLevel": 70,
+          "maxLevel": 100,
+          "startId": 7396,
+          "startAction": "Brotherhood",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7396"
+        }
+      ]
+    },
+    {
+      "display": "Technical Finish",
+      "segment": "offense",
+      "owner": "dancer",
+      "priority": 7,
+      "order": 7,
+      "canonicalId": 15998,
+      "exportHex": "3F4[1-4]",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/dancer/",
+      "rules": [
+        {
+          "minLevel": 70,
+          "maxLevel": 100,
+          "startId": 15998,
+          "startAction": "Technical Step",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A15998"
+        }
+      ],
+      "finishOnlyIds": [
+        16193,
+        16194,
+        16195,
+        16196
+      ],
+      "finishPolicy": "Never restart on Finish. If Step was missed, keep the timer unknown.",
+      "finishSource": "https://github.com/PunishXIV/WrathCombo/blob/main/WrathCombo/Combos/PvE/DNC/DNC_Helper.cs"
+    },
+    {
+      "display": "Embolden",
+      "segment": "offense",
+      "owner": "redmage",
+      "priority": 8,
+      "order": 8,
+      "canonicalId": 7520,
+      "exportHex": "1D60",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/redmage/",
+      "rules": [
+        {
+          "minLevel": 58,
+          "maxLevel": 100,
+          "startId": 7520,
+          "startAction": "Embolden",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7520"
+        }
+      ]
+    },
+    {
+      "display": "Searing Light",
+      "segment": "offense",
+      "owner": "summoner",
+      "priority": 9,
+      "order": 9,
+      "canonicalId": 25801,
+      "exportHex": "64C9",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/summoner/",
+      "rules": [
+        {
+          "minLevel": 66,
+          "maxLevel": 100,
+          "startId": 25801,
+          "startAction": "Searing Light",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A25801"
+        }
+      ]
+    },
+    {
+      "display": "Arcane Circle",
+      "segment": "offense",
+      "owner": "reaper",
+      "priority": 10,
+      "order": 10,
+      "canonicalId": 24405,
+      "exportHex": "5F55",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/reaper/",
+      "rules": [
+        {
+          "minLevel": 72,
+          "maxLevel": 100,
+          "startId": 24405,
+          "startAction": "Arcane Circle",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A24405"
+        }
+      ]
+    },
+    {
+      "display": "Starry Muse",
+      "segment": "offense",
+      "owner": "pictomancer",
+      "priority": 10,
+      "order": 11,
+      "canonicalId": 34675,
+      "exportHex": "8773",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/pictomancer/",
+      "rules": [
+        {
+          "minLevel": 70,
+          "maxLevel": 100,
+          "startId": 34675,
+          "startAction": "Starry Muse",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A34675"
+        }
+      ]
+    },
+    {
+      "display": "Holmgang",
+      "segment": "mitigation",
+      "owner": "warrior",
+      "priority": 0,
+      "order": 12,
+      "canonicalId": 43,
+      "exportHex": "2B",
+      "exportSeconds": 240,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/warrior/",
+      "rules": [
+        {
+          "minLevel": 42,
+          "maxLevel": 100,
+          "startId": 43,
+          "startAction": "Holmgang",
+          "seconds": 240,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A43"
+        }
+      ]
+    },
+    {
+      "display": "Living Dead",
+      "segment": "mitigation",
+      "owner": "darkknight",
+      "priority": 0,
+      "order": 13,
+      "canonicalId": 3638,
+      "exportHex": "E36",
+      "exportSeconds": 300,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/darkknight/",
+      "rules": [
+        {
+          "minLevel": 50,
+          "maxLevel": 100,
+          "startId": 3638,
+          "startAction": "Living Dead",
+          "seconds": 300,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A3638"
+        }
+      ]
+    },
+    {
+      "display": "Superbolide",
+      "segment": "mitigation",
+      "owner": "gunbreaker",
+      "priority": 0,
+      "order": 14,
+      "canonicalId": 16152,
+      "exportHex": "3F18",
+      "exportSeconds": 360,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/gunbreaker/",
+      "rules": [
+        {
+          "minLevel": 50,
+          "maxLevel": 100,
+          "startId": 16152,
+          "startAction": "Superbolide",
+          "seconds": 360,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16152"
+        }
+      ]
+    },
+    {
+      "display": "Hallowed Ground",
+      "segment": "mitigation",
+      "owner": "paladin",
+      "priority": 0,
+      "order": 15,
+      "canonicalId": 30,
+      "exportHex": "1E",
+      "exportSeconds": 420,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/paladin/",
+      "rules": [
+        {
+          "minLevel": 50,
+          "maxLevel": 100,
+          "startId": 30,
+          "startAction": "Hallowed Ground",
+          "seconds": 420,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A30"
+        }
+      ]
+    },
+    {
+      "display": "Shirk",
+      "segment": "mitigation",
+      "owner": "tank",
+      "priority": 1,
+      "order": 16,
+      "canonicalId": 7537,
+      "exportHex": "1D71",
+      "exportSeconds": 120,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/warrior/",
+      "rules": [
+        {
+          "minLevel": 48,
+          "maxLevel": 100,
+          "startId": 7537,
+          "startAction": "Shirk",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7537"
+        }
+      ]
+    },
+    {
+      "display": "Reprisal",
+      "segment": "mitigation",
+      "owner": "tank",
+      "priority": 2,
+      "order": 17,
+      "canonicalId": 7535,
+      "exportHex": "1D6F",
+      "exportSeconds": 60,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/warrior/",
+      "rules": [
+        {
+          "minLevel": 22,
+          "maxLevel": 100,
+          "startId": 7535,
+          "startAction": "Reprisal",
+          "seconds": 60,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7535"
+        }
+      ]
+    },
+    {
+      "display": "Dark Missionary",
+      "segment": "mitigation",
+      "owner": "darkknight",
+      "priority": 3,
+      "order": 18,
+      "canonicalId": 16471,
+      "exportHex": "4057",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/darkknight/",
+      "rules": [
+        {
+          "minLevel": 66,
+          "maxLevel": 100,
+          "startId": 16471,
+          "startAction": "Dark Missionary",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16471"
+        }
+      ]
+    },
+    {
+      "display": "Divine Veil",
+      "segment": "mitigation",
+      "owner": "paladin",
+      "priority": 3,
+      "order": 19,
+      "canonicalId": 3540,
+      "exportHex": "DD4",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/paladin/",
+      "rules": [
+        {
+          "minLevel": 56,
+          "maxLevel": 100,
+          "startId": 3540,
+          "startAction": "Divine Veil",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A3540"
+        }
+      ]
+    },
+    {
+      "display": "Heart of Light",
+      "segment": "mitigation",
+      "owner": "gunbreaker",
+      "priority": 3,
+      "order": 20,
+      "canonicalId": 16160,
+      "exportHex": "3F20",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/gunbreaker/",
+      "rules": [
+        {
+          "minLevel": 64,
+          "maxLevel": 100,
+          "startId": 16160,
+          "startAction": "Heart of Light",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16160"
+        }
+      ]
+    },
+    {
+      "display": "Shake It Off",
+      "segment": "mitigation",
+      "owner": "warrior",
+      "priority": 3,
+      "order": 21,
+      "canonicalId": 7388,
+      "exportHex": "1CDC",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/warrior/",
+      "rules": [
+        {
+          "minLevel": 68,
+          "maxLevel": 100,
+          "startId": 7388,
+          "startAction": "Shake It Off",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7388"
+        }
+      ]
+    },
+    {
+      "display": "Shield Samba",
+      "segment": "mitigation",
+      "owner": "dancer",
+      "priority": 4,
+      "order": 22,
+      "canonicalId": 16012,
+      "exportHex": "3E8C",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/dancer/",
+      "rules": [
+        {
+          "minLevel": 56,
+          "maxLevel": 87,
+          "startId": 16012,
+          "startAction": "Shield Samba",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16012"
+        },
+        {
+          "minLevel": 88,
+          "maxLevel": 100,
+          "startId": 16012,
+          "startAction": "Shield Samba",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16012"
+        }
+      ]
+    },
+    {
+      "display": "Tactician",
+      "segment": "mitigation",
+      "owner": "machinist",
+      "priority": 4,
+      "order": 23,
+      "canonicalId": 16889,
+      "exportHex": "41F9",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/machinist/",
+      "rules": [
+        {
+          "minLevel": 56,
+          "maxLevel": 87,
+          "startId": 16889,
+          "startAction": "Tactician",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16889"
+        },
+        {
+          "minLevel": 88,
+          "maxLevel": 100,
+          "startId": 16889,
+          "startAction": "Tactician",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A16889"
+        }
+      ]
+    },
+    {
+      "display": "Troubadour",
+      "segment": "mitigation",
+      "owner": "bard",
+      "priority": 4,
+      "order": 24,
+      "canonicalId": 7405,
+      "exportHex": "1CED",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/bard/",
+      "rules": [
+        {
+          "minLevel": 62,
+          "maxLevel": 87,
+          "startId": 7405,
+          "startAction": "Troubadour",
+          "seconds": 120,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7405"
+        },
+        {
+          "minLevel": 88,
+          "maxLevel": 100,
+          "startId": 7405,
+          "startAction": "Troubadour",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7405"
+        }
+      ]
+    },
+    {
+      "display": "Addle",
+      "segment": "mitigation",
+      "owner": "magical ranged",
+      "priority": 5,
+      "order": 25,
+      "canonicalId": 7560,
+      "exportHex": "1D88",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/redmage/",
+      "rules": [
+        {
+          "minLevel": 8,
+          "maxLevel": 100,
+          "startId": 7560,
+          "startAction": "Addle",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7560"
+        }
+      ]
+    },
+    {
+      "display": "Feint",
+      "segment": "mitigation",
+      "owner": "melee",
+      "priority": 6,
+      "order": 26,
+      "canonicalId": 7549,
+      "exportHex": "1D7D",
+      "exportSeconds": 90,
+      "guide": "https://na.finalfantasyxiv.com/jobguide/ninja/",
+      "rules": [
+        {
+          "minLevel": 22,
+          "maxLevel": 100,
+          "startId": 7549,
+          "startAction": "Feint",
+          "seconds": 90,
+          "idSource": "https://ff14.huijiwiki.com/wiki/Action%3A7549"
+        }
+      ]
+    }
+  ]
+}

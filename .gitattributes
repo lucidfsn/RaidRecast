@@ -1,0 +1,6 @@
+* text=auto
+*.png binary
+*.zip binary
+*.sln text eol=crlf
+*.cs text eol=lf
+*.json text eol=lf

@@ -1,0 +1,20 @@
+{
+  "Name": "RaidRecast",
+  "InternalName": "RaidRecast",
+  "Author": "lucidfsn",
+  "AssemblyVersion": "0.1.6.2",
+  "DalamudApiLevel": 15,
+  "ApplicableVersion": "any",
+  "Punchline": "Track raid buff, mitigation and healing cooldowns at a glance.",
+  "Description": "Plan your next burst or raidwide with separate Raid Buff, Party Mitigation and Healing & Shields grids. RaidRecast follows your current job when solo and adjusts to your party as players join or leave. When two players share an ability, each gets a separate timer labeled by job and party slot.\n\nChoose large centered or small bottom-left countdowns, highlight the final seconds, and set how each group fills and wraps. Open /rr or /raidrecast to preview the layout with a sample party.\n\nTimers estimate remaining recast from observed actions. A blank icon can also mean no cast has been observed yet.",
+  "RepoUrl": "https://github.com/lucidfsn/RaidRecast",
+  "IconUrl": "https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/assets/raidrecast.png",
+  "Tags": [
+    "raid",
+    "cooldowns",
+    "party",
+    "mitigation",
+    "healing",
+    "hotbar"
+  ]
+}
