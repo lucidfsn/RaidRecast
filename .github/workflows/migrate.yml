@@ -19,4 +19,4 @@ jobs:
           echo 'fad0c05a2f23937f1ee1223ea214c1fa2791450d1276a30d34a6eb722355dddb  dist/RaidRecast-0.1.6.2.zip' | sha256sum --check
           gh release create v0.1.6.2 dist/RaidRecast-0.1.6.2.zip --target "$GITHUB_SHA" --title 'RaidRecast v0.1.6.2' --notes 'Updated the Raid Buff heading and description. This is the same build previously distributed through Dalamud. Existing users can keep their current repository URL and settings.
 
-[Installation and setup](https://github.com/lucidfsn/RaidRecast#install-or-update)'
+          [Installation and setup](https://github.com/lucidfsn/RaidRecast#install-or-update)'
