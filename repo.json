@@ -18,8 +18,8 @@
       "healing",
       "hotbar"
     ],
-    "DownloadLinkInstall": "https://github.com/lucidfsn/RaidRecast/releases/download/v0.1.6.2/RaidRecast-0.1.6.2.zip",
-    "DownloadLinkUpdate": "https://github.com/lucidfsn/RaidRecast/releases/download/v0.1.6.2/RaidRecast-0.1.6.2.zip",
+    "DownloadLinkInstall": "https://github.com/lucidfsn/RaidRecast/releases/download/0.1.6.2/RaidRecast-0.1.6.2.zip",
+    "DownloadLinkUpdate": "https://github.com/lucidfsn/RaidRecast/releases/download/0.1.6.2/RaidRecast-0.1.6.2.zip",
     "DownloadCount": 0,
     "LastUpdate": 1798666804,
     "Changelog": "Updated the Raid Buff heading and description."
