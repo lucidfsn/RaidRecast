@@ -1,43 +1,41 @@
-<p align="center"><img src="assets/raidrecast.png" width="104" height="104" alt="RaidRecast party roles: blue shield, green cross and red sword"></p>
+<p align="center"><img src="assets/raidrecast.png" width="104" height="104" alt="RaidRecast"></p>
 
 # RaidRecast
 
-**RaidRecast is a Dalamud plugin for Final Fantasy XIV that tracks cooldowns solo and in a party.** Arrange three independent groups of action icons around your hotbars to see when your next burst window starts, who has mitigation available, and which healing cooldowns are coming back.
+Track cooldowns in Final Fantasy XIV with three movable groups of native action icons. RaidRecast follows your job when solo and updates as party members join or leave. It runs through Dalamud without ACT.
 
 [Install or update](#install-or-update) · [Release notes](https://github.com/lucidfsn/RaidRecast/releases)
 
-| Group | What you can track |
+| Group | Examples |
 | --- | --- |
-| Raid Buff | Burst windows from Battle Litany, Chain Stratagem, Divination and other raid buffs |
-| Party Mitigation | Damage reduction, tank utility and shields including Reprisal, Feint, Divine Veil and Shake It Off |
-| Healing & Shields | Recovery and healer defensive cooldowns including Kerachole, Sacred Soil, Temperance and Improvisation |
-
-RaidRecast automatically follows your job when you’re alone and adapts to your party when you group up. Two Dragoons using Battle Litany get separate timers marked **DRG 5** and **DRG 6** if they occupy those slots. Shared role actions work the same way. With tooltips enabled, hover over an icon for the player’s name and remaining time.
+| Raid Buff | Battle Litany, Chain Stratagem, Divination |
+| Party Mitigation | Reprisal, Feint, Divine Veil, Shake It Off |
+| Healing & Shields | Kerachole, Sacred Soil, Temperance, Improvisation |
 
 ## Install or update
 
 1. Open `/xlsettings` and find **Custom Plugin Repositories**.
-2. Add this URL with **+**, enable the entry and save.
+2. Paste this URL, click **+**, enable the entry and save.
 
-```text
-https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/repo.json
-```
+   ```text
+   https://raw.githubusercontent.com/lucidfsn/RaidRecast/main/repo.json
+   ```
 
-3. Open `/xlplugins`, search for **RaidRecast**, and choose **Install** or **Update**.
-4. Open `/rr` or `/raidrecast`. Select **Layout preview** for a sample party, then **Simulate cooldowns** to see the timers in motion.
+3. Open `/xlplugins`, search for **RaidRecast** and choose **Install** or **Update**.
 
-## Make the timers easy to read
+## Set up your display
 
-In **Cooldown appearance**, choose large centered numbers or small numbers in the bottom-left corner. Adjust timer size, outline and background, then tune the job and slot labels separately. Icon opacity leaves text brightness unchanged. Highlight the last few seconds in gold, show tenths below ten seconds, or use the clockwise sweep on its own.
+Open `/rr` or `/raidrecast`. Use **Layout preview** and **Simulate cooldowns** to arrange a sample party. **Done** keeps your layout and resumes live tracking.
 
-## Fit the layout around your hotbars
+- Drag an unlocked icon to move its group. **Lock** prevents dragging even in preview. **Click through all icons** disables mouse input and tooltips.
+- Choose rows or columns and set both directions independently. For rows that grow upward, select **Rows**, **Bottom to top** and **Wrap into rows**.
+- Pick abilities under **Actions** or enable **Hide self in party**.
+- In **Cooldown appearance**, choose large centered or small bottom-left numbers. Adjust outlines, labels, final-second highlights, tenths and the clockwise sweep.
 
-- **Fill first** sets whether rows or columns fill first. Set horizontal and vertical directions independently. To grow upward from the bottom of your screen, select **Rows**, **Bottom to top**, and **Wrap into rows**.
-- Drag an unlocked icon to move its whole group. **Lock** prevents dragging even in preview. **Click through all icons** also turns off tooltips and mouse input.
-- **Hide self in party** filters your own icons while grouped. Choose individual abilities under **Actions**. Closing preview keeps your layout and returns to live tracking.
+## Read the timers
 
-## Reading the display
+Two Dragoons in slots 5 and 6 get separate Battle Litany timers labeled **DRG 5** and **DRG 6**. Hover for the player’s name and remaining time.
 
-Timers estimate recast from observed PvE actions. A blank icon can mean the timer elapsed or no cast was observed. A tilde marks an estimate for Tempera Coat because shield absorption can shorten the recast. Resources, prerequisites and missed actions can affect actual availability.
+Timers estimate recast from observed PvE actions. A blank icon means the timer elapsed or no cast was observed. A **~** marks Tempera Coat because absorption can shorten its recast. Job resources and prerequisites still affect availability.
 
-RaidRecast runs through Dalamud without ACT. Square Enix prohibits third-party tools.
+Square Enix prohibits third-party tools.

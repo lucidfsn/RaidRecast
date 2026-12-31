@@ -2,8 +2,9 @@ name: Build RaidRecast
 on:
   push:
     branches: [main]
-    paths: ['RaidRecast/**', 'Tests/**', 'RaidRecast.sln', '.github/workflows/build.yml']
+    paths: &build_paths ['RaidRecast/**', 'Tests/**', 'RaidRecast.slnx', '.github/workflows/build.yml']
   pull_request:
+    paths: *build_paths
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +23,7 @@ jobs:
           export DALAMUD_HOME="$RUNNER_TEMP/dalamud"
           curl -fsSL --retry 3 https://goatcorp.github.io/dalamud-distrib/latest.zip -o "$RUNNER_TEMP/api.zip"
           unzip -q "$RUNNER_TEMP/api.zip" -d "$DALAMUD_HOME"
-          dotnet build RaidRecast.sln -c Release
+          dotnet build RaidRecast.slnx -c Release
           dotnet run --project Tests -c Release --no-build
       - name: Check versions and package runtime files
         run: |
@@ -32,7 +33,10 @@ jobs:
           cd RaidRecast/bin/Release/net10.0
           zip -q -MM "$GITHUB_WORKSPACE/RaidRecast-$version.zip" RaidRecast.dll RaidRecast.json Actions.json ActionOverlay.png
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
         with:
           name: plugin
+          retention-days: 3
+          compression-level: 0
           path: RaidRecast-*.zip
           if-no-files-found: error
