@@ -3,7 +3,7 @@
     "Name": "RaidRecast",
     "InternalName": "RaidRecast",
     "Author": "lucidfsn",
-    "AssemblyVersion": "0.1.6.3",
+    "AssemblyVersion": "0.1.6.4",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "Track raid buff, mitigation and healing cooldowns at a glance.",
@@ -18,10 +18,10 @@
       "healing",
       "hotbar"
     ],
-    "DownloadLinkInstall": "https://github.com/lucidfsn/RaidRecast/releases/download/0.1.6.3/RaidRecast-0.1.6.3.zip",
-    "DownloadLinkUpdate": "https://github.com/lucidfsn/RaidRecast/releases/download/0.1.6.3/RaidRecast-0.1.6.3.zip",
+    "DownloadLinkInstall": "https://github.com/lucidfsn/RaidRecast/releases/download/0.1.6.4/RaidRecast-0.1.6.4.zip",
+    "DownloadLinkUpdate": "https://github.com/lucidfsn/RaidRecast/releases/download/0.1.6.4/RaidRecast-0.1.6.4.zip",
     "DownloadCount": 0,
-    "LastUpdate": 1798719418,
-    "Changelog": "High-resolution action icons for all tracked abilities."
+    "LastUpdate": 1798719808,
+    "Changelog": "Action icons now load directly from FFXIV through Dalamud. Cooldowns and level requirements are unchanged."
   }
 ]
