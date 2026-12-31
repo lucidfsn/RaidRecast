@@ -168,7 +168,8 @@ public unsafe partial class Plugin
         var d = ImGui.GetBackgroundDrawList(); float s = g.Size;
         var q = p + new Vector2(s); var center = (p + q) / 2;
         uint Tint(uint rgb) => (rgb & 0xffffff) | ((rgb >> 24) * (uint)g.Opacity / 100 << 24);
-        var icon = textures.GetFromGameIcon(new GameIconLookup(t.R.Icon, hiRes: true)).GetWrapOrDefault();
+        var icon = textures.GetFromFile(iconPaths[t.R.Icon]).GetWrapOrDefault()
+            ?? textures.GetFromGameIcon(new GameIconLookup(t.R.Icon, hiRes: true)).GetWrapOrDefault();
         if (icon != null) d.AddImage(icon.Handle, p, q, Vector2.Zero, Vector2.One, Tint(0xffffffff));
         var left = (preview ? samples.Timers : engine).Left(t, Environment.TickCount64);
         if (left > 0 && cfg.Look.Sweep)

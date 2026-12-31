@@ -43,6 +43,7 @@ public unsafe partial class Plugin : IDalamudPlugin
     readonly ITextureProvider textures;
     readonly Settings cfg;
     readonly Rule[] rules;
+    readonly Dictionary<uint, string> iconPaths;
     readonly Engine engine;
     readonly string dir;
     readonly ConcurrentQueue<(uint Actor, uint Action, uint Seq, long Time)> queue = new();
@@ -79,6 +80,7 @@ public unsafe partial class Plugin : IDalamudPlugin
             }
         }
         rules = System.Text.Json.JsonSerializer.Deserialize<Rule[]>(File.ReadAllText(Path.Combine(dir, "Actions.json")))!;
+        iconPaths = rules.Select(r => r.Icon).Distinct().ToDictionary(id => id, id => Path.Combine(dir, "icons", $"{id}.png"));
         engine = new(rules); samples = new(rules);
         try
         {
@@ -92,13 +94,13 @@ public unsafe partial class Plugin : IDalamudPlugin
         p.UiBuilder.Draw += Draw; p.UiBuilder.OpenConfigUi += Open;
     }
     void Open() => show = true;
-    void Receive(uint source, Character* actor, Vector3* pos, AE.Header* h, AE.TargetEffects* effects, GameObjectId* targets)
+    void Receive(uint casterId, Character* actor, Vector3* pos, AE.Header* h, AE.TargetEffects* effects, GameObjectId* targets)
     {
         try
         {
-            if (h != null && h->ActionType == 1) queue.Enqueue((source, h->ActionId, h->GlobalSequence, Environment.TickCount64));
+            if (h != null && h->ActionType == 1) queue.Enqueue((casterId, h->ActionId, h->GlobalSequence, Environment.TickCount64));
         }
-        finally { hook!.Original(source, actor, pos, h, effects, targets); }
+        finally { hook!.Original(casterId, actor, pos, h, effects, targets); }
     }
     void Restart(Dalamud.Game.DutyState.IDutyStateEventArgs args) { queue.Clear(); engine.Reset(true); }
     void Zone(uint id) { queue.Clear(); engine.Reset(false); Preview(false); }

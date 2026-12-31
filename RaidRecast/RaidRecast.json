@@ -2,7 +2,7 @@
   "Name": "RaidRecast",
   "InternalName": "RaidRecast",
   "Author": "lucidfsn",
-  "AssemblyVersion": "0.1.6.2",
+  "AssemblyVersion": "0.1.6.3",
   "DalamudApiLevel": 15,
   "ApplicableVersion": "any",
   "Punchline": "Track raid buff, mitigation and healing cooldowns at a glance.",

@@ -2,7 +2,7 @@ name: Build RaidRecast
 on:
   push:
     branches: [main]
-    paths: ['RaidRecast/**', 'Tests/**', 'RaidRecast.sln', '.github/workflows/build.yml']
+    paths: ['RaidRecast/**', 'Tests/**', 'RaidRecast.sln', '.github/workflows/build.yml', '.github/icons.py']
   pull_request:
   workflow_dispatch:
 permissions:
@@ -29,8 +29,9 @@ jobs:
           version=$(jq -er .AssemblyVersion RaidRecast/RaidRecast.json)
           [[ "$version" =~ ^[0-9]+(\.[0-9]+){3}$ ]]
           test "$version" = "$(dotnet msbuild RaidRecast/RaidRecast.csproj -getProperty:Version)"
+          python3 .github/icons.py
           cd RaidRecast/bin/Release/net10.0
-          zip -q -MM "$GITHUB_WORKSPACE/RaidRecast-$version.zip" RaidRecast.dll RaidRecast.json Actions.json ActionOverlay.png
+          zip -q -MM "$GITHUB_WORKSPACE/RaidRecast-$version.zip" RaidRecast.dll RaidRecast.json Actions.json ActionOverlay.png icons/*.png
       - uses: actions/upload-artifact@v4
         with:
           name: plugin
