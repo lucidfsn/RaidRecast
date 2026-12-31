@@ -1,0 +1,63 @@
+name: Build RaidRecast
+on:
+  push:
+    branches: [main]
+    paths: ['RaidRecast/**', 'Tests/**', 'RaidRecast.sln', '.github/workflows/build.yml']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: Create a draft GitHub release for a new version
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.package.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Build against stable Dalamud and check cooldown logic
+        run: |
+          export DALAMUD_HOME="$RUNNER_TEMP/dalamud"
+          curl -fsSL --retry 3 https://goatcorp.github.io/dalamud-distrib/latest.zip -o "$RUNNER_TEMP/api.zip"
+          unzip -q "$RUNNER_TEMP/api.zip" -d "$DALAMUD_HOME"
+          dotnet build RaidRecast.sln -c Release
+          dotnet run --project Tests -c Release --no-build
+      - name: Check versions and package runtime files
+        id: package
+        run: |
+          version=$(jq -er .AssemblyVersion RaidRecast/RaidRecast.json)
+          [[ "$version" =~ ^[0-9]+(\.[0-9]+){3}$ ]]
+          test "$version" = "$(dotnet msbuild RaidRecast/RaidRecast.csproj -getProperty:Version)"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          cd RaidRecast/bin/Release/net10.0
+          zip -q -MM "$GITHUB_WORKSPACE/RaidRecast-$version.zip" RaidRecast.dll RaidRecast.json Actions.json ActionOverlay.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plugin
+          path: RaidRecast-*.zip
+          if-no-files-found: error
+  draft:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.draft && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: plugin
+      - name: Draft a release for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          gh release create "v$VERSION" "RaidRecast-$VERSION.zip" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --title "RaidRecast v$VERSION" --generate-notes
