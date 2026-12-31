@@ -43,7 +43,6 @@ public unsafe partial class Plugin : IDalamudPlugin
     readonly ITextureProvider textures;
     readonly Settings cfg;
     readonly Rule[] rules;
-    readonly Dictionary<uint, string> iconPaths;
     readonly Engine engine;
     readonly string dir;
     readonly ConcurrentQueue<(uint Actor, uint Action, uint Seq, long Time)> queue = new();
@@ -80,7 +79,6 @@ public unsafe partial class Plugin : IDalamudPlugin
             }
         }
         rules = System.Text.Json.JsonSerializer.Deserialize<Rule[]>(File.ReadAllText(Path.Combine(dir, "Actions.json")))!;
-        iconPaths = rules.Select(r => r.Icon).Distinct().ToDictionary(id => id, id => Path.Combine(dir, "icons", $"{id}.png"));
         engine = new(rules); samples = new(rules);
         try
         {

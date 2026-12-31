@@ -22,6 +22,6 @@
     "DownloadLinkUpdate": "https://github.com/lucidfsn/RaidRecast/releases/download/0.1.6.3/RaidRecast-0.1.6.3.zip",
     "DownloadCount": 0,
     "LastUpdate": 1798719418,
-    "Changelog": "High-resolution XIVAPI action icons now load locally, with game icons as a fallback."
+    "Changelog": "High-resolution action icons for all tracked abilities."
   }
 ]
